@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1039695837187",
+    "project_id": "frankie-2026-2",
+    "storage_bucket": "frankie-2026-2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1039695837187:android:ca705ec888efabf06ef636",
+        "android_client_info": {
+          "package_name": "com.example.frankie2026_2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDC_WOm0fsjO4bzEJ4GYeWTwMwxgsiAfoE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

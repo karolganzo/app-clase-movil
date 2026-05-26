@@ -1,16 +1,20 @@
-# frankie2026_2
+# Aplicación de clase — Programación Móvil 1
 
-A new Flutter project.
+Aplicación desarrollada durante el curso de Programación Móvil 1 como material
+didáctico, siguiendo las clases del profesor. Su propósito fue aprender y
+practicar distintas capacidades del desarrollo móvil con Flutter, integrando
+varias funcionalidades de ejemplo en una sola aplicación.
 
-## Getting Started
+## Funcionalidades incluidas
 
-This project is a starting point for a Flutter application.
+- Pantalla principal con lectura de datos desde Firebase
+- Calculadora básica
+- Calendario con registro de eventos en Cloud Firestore
+- Pantalla de ubicación con mapa y geolocalización
+- Navegación entre pantallas mediante un menú inferior
 
-A few resources to get you started if this is your first Flutter project:
+## Tecnologías utilizadas
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Flutter (Dart)
+- Firebase / Cloud Firestore
+- Paquetes de pub.dev: syncfusion_flutter_calendar, geolocator, flutter_map, url_launcher
